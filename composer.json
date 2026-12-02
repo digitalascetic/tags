@@ -1,6 +1,6 @@
 {
   "name": "digitalascetic/tags",
-  "version": "6.2.0",
+  "version": "7.0.0",
   "license": "Proprietary",
   "type": "library",
   "description": "Digital Ascetic Tags Bundle",
@@ -27,9 +27,9 @@
     }
   },
   "require": {
-    "php": "^8.1.0",
+    "php": "^8.2",
     "ext-json": "*",
-    "symfony/framework-bundle": "^6.2",
+    "symfony/framework-bundle": "^7.4",
     "symfony/orm-pack": "*"
   },
   "require-dev": {

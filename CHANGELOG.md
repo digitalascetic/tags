@@ -1,5 +1,12 @@
 # CHANGELOG
 
+7.0.0
+-----
+* Requires Symfony ^7.4 and PHP ^8.2.
+* `TaggableSubscriber` is registered as a Doctrine event listener instead of a subscriber.
+* Added the native return types required by Symfony 7 (configuration, commands, extension, event subscribers).
+* Serializer and routing attributes are imported from their `Attribute` namespaces.
+
 6.2.0
 -----
 * Symfony 6.2 compatibility.

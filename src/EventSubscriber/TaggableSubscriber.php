@@ -6,13 +6,11 @@ use DigitalAscetic\TagsBundle\Model\ITag;
 use DigitalAscetic\TagsBundle\Model\ITaggable;
 use DigitalAscetic\TagsBundle\Model\ITaggableTag;
 use DigitalAscetic\TagsBundle\Model\ITagRelationship;
-use Doctrine\Common\EventSubscriber;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\Persistence\Event\LifecycleEventArgs;
 use Doctrine\ORM\Event\OnFlushEventArgs;
-use Doctrine\ORM\Events;
 
-class TaggableSubscriber implements EventSubscriber
+class TaggableSubscriber
 {
     const SERVICE_NAME = 'ascetic.tags.taggable.subscriber';
 
@@ -25,15 +23,6 @@ class TaggableSubscriber implements EventSubscriber
     public function __construct(array $config)
     {
         $this->config = $config;
-    }
-
-    public function getSubscribedEvents()
-    {
-        return array(
-            Events::postPersist,
-            Events::preRemove,
-            Events::onFlush,
-        );
     }
 
     public function postPersist(LifecycleEventArgs $args)
